@@ -202,6 +202,7 @@ section { font-size: 21px; }
 - Ferguson, V. A., & Lai, C. (2026). Sanction-busting shoppers: consumer 'buycotts' as defensive economic statecraft. *Review of International Political Economy*, 33(5), 2379-2412. https://doi.org/10.1080/09692290.2026.2667945
 - Zhao, Y. (2026). China's Suspensions of Taiwanese Agricultural Imports. *Asian Survey*, 1-36. https://doi.org/10.1525/as.2026.3180120
 
+
 <style scoped>
 section { font-size: 24px; }
 </style>
